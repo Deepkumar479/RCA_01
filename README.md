@@ -63,8 +63,8 @@ The application provides 4 interactive views:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Deepkumar479/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/Deepkumar479/RCA_01.git
+cd RCA_01
 ```
 
 ### 2. Create and activate a virtual environment
